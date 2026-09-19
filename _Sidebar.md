@@ -1,4 +1,4 @@
-**AI MS8AT J-Tec — Future**
+**MS8AT GLOBAL — Future — J-Tec**
 
 - [Главная / 首页 / Home](Home)
 - [Русский — начало работы](Start-RU)
